@@ -1,0 +1,44 @@
+:root {
+  --card-bg: #151a2d;
+  --card-text: #f4f5ff;
+  --card-muted: #a6adc7;
+  --card-accent: #8b7cff;
+  --card-gap: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--card-gap);
+}
+
+.dashboard-card {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid color-mix(in srgb, var(--card-accent) 35%, transparent);
+  border-radius: 1rem;
+  background: var(--card-bg);
+  color: var(--card-text);
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+.dashboard-card p {
+  overflow-wrap: anywhere;
+  color: var(--card-muted);
+}
+
+.dashboard-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--card-accent);
+}
+
+.dashboard-card:focus-within {
+  outline: 3px solid var(--card-accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-card {
+    transition: none;
+  }
+}

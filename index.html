@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CodeWorld — практический гид по Python, C#, JavaScript, HTML и CSS.">
+  <title>CodeWorld — мир программирования</title>
+  <script src="assets/js/theme-init.js"></script>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="CodeWorld — на главную">&lt;CodeWorld/&gt;</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="header-tools">
+      <label class="sr-only" for="theme-select">Цветовая тема</label>
+      <select class="theme-select" id="theme-select" data-theme-select aria-label="Цветовая тема">
+        <option value="dark">Тёмная</option><option value="light">Светлая</option><option value="system">Системная</option>
+      </select>
+      <button class="profile-button" type="button" data-profile-button aria-label="Войти или открыть профиль">Войти</button>
+    </div>
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <a href="pages/python/index.html">Python</a>
+      <a href="pages/csharp/index.html">C#</a>
+      <a href="pages/javascript/index.html">JavaScript</a>
+      <a href="pages/html/index.html">HTML</a>
+      <a href="pages/css/index.html">CSS</a>
+      <a href="#compare">Сравнение</a>
+      <a href="#roadmap">Путь</a>
+      <a href="#signup">Запись</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">ТВОЯ ТОЧКА СТАРТА</p>
+        <h1>Пиши код.<br><span>Меняй мир.</span></h1>
+        <p class="hero-lead">Изучи пять технологий, которые помогают создавать сайты, приложения, игры и умные сервисы.</p>
+        <a class="button" href="#languages">Выбрать язык <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-code" aria-label="Пример кода">
+        <div class="window-bar"><i></i><i></i><i></i><span>first_project.py</span></div>
+        <pre><code><span class="code-purple">def</span> <span class="code-blue">build_future</span>():
+    skills = [<span class="code-green">"curiosity"</span>, <span class="code-green">"code"</span>]
+    <span class="code-purple">return</span> <span class="code-yellow">"something great"</span>
+
+<span class="code-blue">print</span>(build_future())</code></pre>
+        <p class="terminal-output">&gt; something great</p>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <section class="section language-section" id="languages">
+      <div class="section-heading">
+        <p class="eyebrow">ВЫБИРАЙ СВОЙ ИНСТРУМЕНТ</p>
+        <h2>Языки и технологии</h2>
+        <p>Открой страницу технологии: там собраны примеры, дерево файлов и разбор кода.</p>
+      </div>
+      <label class="search-box">
+        <span class="sr-only">Поиск по языкам и задачам</span>
+        <span aria-hidden="true">⌕</span>
+        <input type="search" id="language-search" placeholder="Найти язык или задачу..." autocomplete="off">
+      </label>
+      <p class="search-status" id="search-status" aria-live="polite"></p>
+      <div class="language-grid">
+        <a class="language-card card-python" data-search="python пайтон backend бэкенд данные ии ai ml автоматизация бот" href="pages/python/index.html">
+          <span class="card-mark">Py</span><span class="card-label">BACKEND · DATA · AI</span>
+          <h3>Python</h3><p>Боты, аналитика, автоматизация и машинное обучение.</p><span class="card-link">Изучить Python <b>↗</b></span>
+        </a>
+        <a class="language-card card-csharp" data-search="c# csharp шарп backend бэкенд игры unity .net qa" href="pages/csharp/index.html">
+          <span class="card-mark">C#</span><span class="card-label">BACKEND · GAMES</span>
+          <h3>C#</h3><p>Серверы на .NET, корпоративные приложения и игры на Unity.</p><span class="card-link">Изучить C# <b>↗</b></span>
+        </a>
+        <a class="language-card card-js" data-search="javascript js фронтенд frontend fullstack браузер интерактивность qa" href="pages/javascript/index.html">
+          <span class="card-mark">JS</span><span class="card-label">FRONTEND · FULLSTACK</span>
+          <h3>JavaScript</h3><p>Интерактивные интерфейсы, веб-приложения и серверы.</p><span class="card-link">Изучить JavaScript <b>↗</b></span>
+        </a>
+        <a class="language-card card-html" data-search="html разметка frontend фронтенд доступность seo" href="pages/html/index.html">
+          <span class="card-mark">&lt;/&gt;</span><span class="card-label">FRONTEND · STRUCTURE</span>
+          <h3>HTML</h3><p>Семантическая структура и доступное содержимое веб-страниц.</p><span class="card-link">Изучить HTML <b>↗</b></span>
+        </a>
+        <a class="language-card card-css" data-search="css стили frontend фронтенд дизайн адаптивность ui" href="pages/css/index.html">
+          <span class="card-mark">{ }</span><span class="card-label">FRONTEND · DESIGN</span>
+          <h3>CSS</h3><p>Сетка, типографика, анимация и адаптация интерфейсов.</p><span class="card-link">Изучить CSS <b>↗</b></span>
+        </a>
+      </div>
+      <p class="no-results" id="no-results" hidden>Ничего не найдено. Попробуй изменить запрос.</p>
+    </section>
+
+    <section class="section comparison-section" id="compare">
+      <div class="section-heading">
+        <p class="eyebrow">КОРОТКО И ПО ДЕЛУ</p>
+        <h2>Что выбрать?</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>Ориентир для первого проекта</caption>
+          <thead><tr><th scope="col">Технология</th><th scope="col">Старт</th><th scope="col">Частые задачи</th><th scope="col">В продакшене</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">HTML</th><td>Легко</td><td>Структура страниц</td><td>Доступный интерфейс и SEO</td></tr>
+            <tr><th scope="row">CSS</th><td>Легко</td><td>Стили и адаптивность</td><td>Дизайн-системы, UI</td></tr>
+            <tr><th scope="row">JavaScript</th><td>Средне</td><td>Интерактивность</td><td>Браузер, Node.js, API</td></tr>
+            <tr><th scope="row">Python</th><td>Легко</td><td>Скрипты, данные, API</td><td>Django/FastAPI, ML, облако</td></tr>
+            <tr><th scope="row">C#</th><td>Средне</td><td>Сервисы и игры</td><td>.NET, Azure, Unity</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section roadmap-section" id="roadmap">
+      <div class="section-heading">
+        <p class="eyebrow">ОТ ИДЕИ ДО ПОРТФОЛИО</p>
+        <h2>Путь разработчика</h2>
+      </div>
+      <ol class="roadmap">
+        <li><span>01</span><div><h3>Собери страницу</h3><p>Начни с HTML и добавь оформление на CSS.</p></div></li>
+        <li><span>02</span><div><h3>Добавь поведение</h3><p>Используй JavaScript для взаимодействия с пользователем.</p></div></li>
+        <li><span>03</span><div><h3>Выбери специализацию</h3><p>Попробуй Python для данных и сервисов или C# для .NET и игр.</p></div></li>
+        <li><span>04</span><div><h3>Создай проект</h3><p>Проверь идею, напиши тесты и опубликуй результат в портфолио.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="section signup-section" id="signup">
+      <div class="signup-copy">
+        <p class="eyebrow">ПЕРВЫЙ ШАГ — ЗА ТОБОЙ</p>
+        <h2>Запишись на вводное занятие</h2>
+        <p>Демо-форма сохраняет заявку только в этом браузере. Данные никуда не отправляются.</p>
+      </div>
+      <form class="signup-form" id="signup-form">
+        <label>Имя<input name="name" type="text" required minlength="2" maxlength="80" autocomplete="name" placeholder="Например, Алексей"></label>
+        <label>Email<input name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"></label>
+        <label>Телефон <span class="optional">(необязательно)</span><input name="phone" type="tel" maxlength="32" autocomplete="tel" placeholder="+7 900 000-00-00"></label>
+        <label>Интересующая технология
+          <select name="language" required>
+            <option value="">Выбери направление</option><option>Python</option><option>C#</option><option>JavaScript</option><option>HTML</option><option>CSS</option>
+          </select>
+        </label>
+        <label class="form-wide">О себе <span class="optional">(необязательно)</span><textarea name="about" rows="3" maxlength="500" placeholder="Расскажи, что хочешь создавать"></textarea></label>
+        <button class="button form-wide" type="submit">Сохранить заявку <span aria-hidden="true">→</span></button>
+        <p class="form-status form-wide" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="logo" href="#top">&lt;CodeWorld/&gt;</a><p>© 2026 CodeWorld. Учись создавать.</p><a href="#top">Наверх ↑</a></footer>
+</body>
+</html>

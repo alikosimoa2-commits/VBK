@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Пример доступной семантической страницы курса.">
+  <title>Курс: создаём веб-проекты</title>
+</head>
+<body>
+  <a href="#main">Перейти к содержимому</a>
+  <header>
+    <a href="../../index.html" aria-label="CodeWorld — главная">CodeWorld</a>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="#program">Программа</a></li>
+        <li><a href="#about">О курсе</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section aria-labelledby="intro-title">
+      <h1 id="intro-title">Создай свой первый веб-проект</h1>
+      <p>Практика HTML, CSS и JavaScript шаг за шагом.</p>
+      <a href="#program">Посмотреть программу</a>
+    </section>
+    <section id="program" aria-labelledby="program-title">
+      <h2 id="program-title">Программа курса</h2>
+      <ol>
+        <li><h3>Структура</h3><p>Семантическая HTML-разметка.</p></li>
+        <li><h3>Интерфейс</h3><p>Адаптивный дизайн с помощью CSS.</p></li>
+        <li><h3>Поведение</h3><p>Обработчики событий на JavaScript.</p></li>
+      </ol>
+    </section>
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Формат</h2>
+      <p>Каждая тема закрепляется самостоятельной практикой.</p>
+      <button type="button">Записаться на курс</button>
+    </section>
+  </main>
+  <footer><p>Учебный пример CodeWorld.</p></footer>
+</body>
+</html>
